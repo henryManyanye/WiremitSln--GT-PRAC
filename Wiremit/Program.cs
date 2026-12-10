@@ -12,17 +12,36 @@ builder.Services.AddOpenApi();
 
 var app = builder.Build();
 
-// Configure the HTTP request pipeline.
-if (app.Environment.IsDevelopment())
+var MyAllowSpecificOrigins = "_myAllowSpecificOrigins";
+builder.Services.AddCors(options =>
 {
-    app.MapOpenApi();
-    app.UseSwaggerUi(options =>
+    options.AddPolicy(name: MyAllowSpecificOrigins, policy =>
     {
-        options.DocumentPath = "/openapi/v1.json";
+        policy
+            .WithOrigins(
+                "http://localhost:5173",
+                "http://localhost:5174",
+                "https://*.azurewebsites.net",
+                "https://*.onrender.com",
+                "https://*.github.dev"
+            )
+            .SetIsOriginAllowedToAllowWildcardSubdomains()
+            .AllowAnyHeader()
+            .WithMethods("GET", "POST", "PATCH")
+            .AllowCredentials();
     });
-}
+});
+
+// Configure the HTTP request pipeline.
+app.MapOpenApi();
+app.UseSwaggerUi(options =>
+{
+    options.DocumentPath = "/openapi/v1.json";
+});
 
 app.UseHttpsRedirection();
+
+app.UseCors(MyAllowSpecificOrigins);
 
 app.MapControllers();
 
