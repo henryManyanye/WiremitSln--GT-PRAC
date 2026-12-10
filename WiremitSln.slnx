@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Wiremit/Wiremit.csproj" />
+  <Project Path="WiremitTests/WiremitTests.csproj" />
+</Solution>
