@@ -5,9 +5,6 @@ INNER JOIN customers ON transfers.customer_id = customers.id
 INNER JOIN recipients ON transfers.recipient_id = recipients.id
 WHERE status = 'PENDING' AND ((JULIANDAY(DATETIME('now', 'localtime')) - JULIANDAY(created_at)) * 86400) > 3600;
 
- 
--- SELECT ((JULIANDAY(DATETIME('now', 'localtime')) - JULIANDAY(created_at)) * 86400) / 60 FROM transfers;
-
 -- (b) show the total amount and total fees per customer for this month, highest first; 
 SELECT customer_id, SUM(amount) AS "Total Amount", SUM(fee) AS "TOTAL FEES"
 FROM transfers
