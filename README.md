@@ -44,3 +44,10 @@ Swagger is available at /swagger
 Scalar is available at /scalar
 
 Consult [Schema](Wiremit/Scripts/schema.sql) before testing API routes
+
+## Challenges faced
++ No access to a machine than runs Docker so I tried using a VM on Azure but it didn't work since there is no access to Hyper-V from the VM. I ended up testing the DockerFile on Azure Cloud Shell. I also tried on Github Codespaces but the issue of port redirection was making it unclear whether the DockerFile is perfect
++ .NET 10 is unpredictable when it comes to Sqlite
++ NSwag package doesn't work perfectly on .NET 10 when the API is hosted online (it works fine locally though):
+  <img width="1397" height="643" alt="image" src="https://github.com/user-attachments/assets/0f59e9b8-5250-416c-8dcf-c7c8da9ef309" />
+
