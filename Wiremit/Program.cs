@@ -39,15 +39,9 @@ if (app.Environment.IsDevelopment())
     app.UseSwaggerUi(options =>
     {
         options.DocumentPath = "/openapi/v1.json";
+        // options.SwaggerEndpoint("/openapi/v1.json", "v1");
     });
 }
-
-app.MapOpenApi();
-app.UseSwaggerUi(options =>
-{
-    options.DocumentPath = "/openapi/v1.json";
-    options.SwaggerEndpoint("/openapi/v1.json", "v1");
-});
 
 app.UseHttpsRedirection();
 
