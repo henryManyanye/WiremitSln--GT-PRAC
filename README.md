@@ -27,7 +27,7 @@ Assumption: Transfers are made via API calls therefore sample transfers were not
 
 [Github Workflow](.github/workflows)
 
-### How to run on development machine
+### How to run on development machine 
 ```
 git clone https://github.com/henryManyanye/WiremitSln--GT-PRAC.git
 
@@ -35,3 +35,5 @@ cd WiremitSln--GT-PRAC/Wiremit
 
 dotnet run
 ```
+Swagger is available at /swagger
+Scalar is available at /scalar
