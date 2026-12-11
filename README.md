@@ -25,7 +25,7 @@
 
 [Github Workflow](.github/workflows)
 
-### How to run
+### How to run on development machine
 ```
 git clone https://github.com/henryManyanye/WiremitSln--GT-PRAC.git
 
