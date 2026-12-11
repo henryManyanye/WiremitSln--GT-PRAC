@@ -34,16 +34,17 @@ builder.Services.AddCors(options =>
 var app = builder.Build();
 
 // Configure the HTTP request pipeline.
-if (app.Environment.IsDevelopment())
+// if (app.Environment.IsDevelopment())
+// {
+app.MapOpenApi();
+app.UseSwaggerUi(options =>
 {
-    app.MapOpenApi();
-    app.UseSwaggerUi(options =>
-    {
-        options.DocumentPath = "/openapi/v1.json";
-        // options.SwaggerEndpoint("/openapi/v1.json", "v1");
-        app.MapScalarApiReference();
-    });
-}
+    options.DocumentPath = "/openapi/v1.json";
+    // options.SwaggerEndpoint("/openapi/v1.json", "v1");
+    app.MapScalarApiReference();
+});
+
+// }
 
 app.UseHttpsRedirection();
 
