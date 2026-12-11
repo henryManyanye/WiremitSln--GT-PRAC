@@ -3,6 +3,8 @@
 ## Task 1: Database
 [Scripts](Wiremit/Scripts)
 
+Assumption: Transfers are made via API calls therefore sample transfers were not hardcoded.
+
 [Models](Wiremit/Models)
 
 ## Task 2: Fix the fee calculation 
