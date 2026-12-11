@@ -9,7 +9,10 @@
 ## Task 3: API (35 marks)
 [Controller](Wiremit/TransfersController.cs)
 
-[Tests](WiremitTests)
+<img width="1400" height="701" alt="image" src="https://github.com/user-attachments/assets/697dc0e1-e394-469d-9921-8f96c322fbac" />
+
+
+[Tests](WiremitTests/TestTransfersController.cs)
 
 ## Task 4: Run it anywhere
 [Docker](Dockerfile)
