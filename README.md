@@ -38,3 +38,5 @@ dotnet run
 Swagger is available at /swagger
 
 Scalar is available at /scalar
+
+Consult [Schema](Wiremit/Scripts/schema.sql) before testing API routes
