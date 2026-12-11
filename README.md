@@ -1,4 +1,8 @@
 # GT Practical
+Written using:
++ C#
++ ASP.NET Core
++ SQLite
 
 ## Task 1: Database
 [Scripts](Wiremit/Scripts)
