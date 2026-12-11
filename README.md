@@ -16,7 +16,7 @@ Assumption: Transfers are made via API calls therefore sample transfers were not
 
 [Unit Tests](https://github.com/henryManyanye/WiremitSln--GT-PRAC/blob/b85c2fc42fd4e51624c8c72bcf2f7ea91f8fe492/WiremitTests/TestTransfersController.cs#L49)
 
-## Task 3: API 
+## Task 3: API (this was my core focus since it's the core of the service)
 [Controller](Wiremit/TransfersController.cs)
 
 <img width="1400" height="701" alt="image" src="https://github.com/user-attachments/assets/697dc0e1-e394-469d-9921-8f96c322fbac" />
@@ -50,4 +50,7 @@ Consult [Schema](Wiremit/Scripts/schema.sql) before testing API routes
 + .NET 10 is unpredictable when it comes to Sqlite
 + NSwag package doesn't work perfectly on .NET 10 when the API is hosted online (it works fine locally though):
   <img width="1397" height="643" alt="image" src="https://github.com/user-attachments/assets/0f59e9b8-5250-416c-8dcf-c7c8da9ef309" />
+
+  ## What was left
+  + UI - Reason is because I thought for now we can work with Swagger to test the APIs
 
