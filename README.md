@@ -9,5 +9,9 @@
 ## Task 3: API (35 marks)
 [Controller](Wiremit/TransfersController.cs)
 
+[Tests](WiremitTests)
+
 ## Task 4: Run it anywhere
 [Docker](Dockerfile)
+
+[Github Workflow](.github/workflows)
