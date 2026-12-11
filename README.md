@@ -10,7 +10,7 @@
 
 [Unit Tests](https://github.com/henryManyanye/WiremitSln--GT-PRAC/blob/b85c2fc42fd4e51624c8c72bcf2f7ea91f8fe492/WiremitTests/TestTransfersController.cs#L49)
 
-## Task 3: API (35 marks)
+## Task 3: API 
 [Controller](Wiremit/TransfersController.cs)
 
 <img width="1400" height="701" alt="image" src="https://github.com/user-attachments/assets/697dc0e1-e394-469d-9921-8f96c322fbac" />
@@ -24,3 +24,12 @@
 [Docker](Dockerfile)
 
 [Github Workflow](.github/workflows)
+
+### How to run
+```
+git clone https://github.com/henryManyanye/WiremitSln--GT-PRAC.git
+
+cd WiremitSln--GT-PRAC/Wiremit
+
+dotnet run
+```
