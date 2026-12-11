@@ -8,6 +8,8 @@
 ## Task 2: Fix the fee calculation 
 [Services - Fee calculation](https://github.com/henryManyanye/WiremitSln--GT-PRAC/blob/3f45543bb464f353d3387aba02d83a9089515c31/Wiremit/Services/TransferService.cs#L303) 
 
+[Unit Tests](https://github.com/henryManyanye/WiremitSln--GT-PRAC/blob/b85c2fc42fd4e51624c8c72bcf2f7ea91f8fe492/WiremitTests/TestTransfersController.cs#L49)
+
 ## Task 3: API (35 marks)
 [Controller](Wiremit/TransfersController.cs)
 
