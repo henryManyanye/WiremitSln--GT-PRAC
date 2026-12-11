@@ -40,7 +40,6 @@ if (app.Environment.IsDevelopment())
     app.UseSwaggerUi(options =>
     {
         options.DocumentPath = "/openapi/v1.json";
-        options.Path = "/openapi/v1.json";
         // options.SwaggerEndpoint("/openapi/v1.json", "v1");
         app.MapScalarApiReference();
     });
