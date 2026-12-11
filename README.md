@@ -3,6 +3,8 @@
 ## Task 1: Database
 [Scripts](Wiremit/Scripts)
 
+[Models](Wiremit/Models)
+
 ## Task 2: Fix the fee calculation 
 [Services - Fee calculation](https://github.com/henryManyanye/WiremitSln--GT-PRAC/blob/3f45543bb464f353d3387aba02d83a9089515c31/Wiremit/Services/TransferService.cs#L303) 
 
@@ -11,6 +13,8 @@
 
 <img width="1400" height="701" alt="image" src="https://github.com/user-attachments/assets/697dc0e1-e394-469d-9921-8f96c322fbac" />
 
+
+[Transfer class](Wiremit/Models/Transfer.cs)
 
 [Tests](WiremitTests/TestTransfersController.cs)
 
