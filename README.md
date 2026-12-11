@@ -36,4 +36,5 @@ cd WiremitSln--GT-PRAC/Wiremit
 dotnet run
 ```
 Swagger is available at /swagger
+
 Scalar is available at /scalar
